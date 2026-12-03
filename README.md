@@ -36,6 +36,12 @@ https://community.sports-interactive.com/forums/topic/340733-fm15-surrey-super-l
 
 https://www.abc.net.au/triplejunearthed/artist/nexxus-drako/
 
+https://open.spotify.com/artist/49p9AehKjYLAYLaSOXjzVA
+
+https://music.apple.com/us/artist/nexxus-drako/726135523
+
+https://yarrarangesyouthservices.bandcamp.com/album/hit-the-road-compilation (track 5)
+
 https://inara.cz/elite/minorfaction/77558/
 
 https://nexxusdrakoarchive.itch.io/
